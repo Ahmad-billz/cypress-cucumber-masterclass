@@ -1,0 +1,27 @@
+{
+  "name": "cypress-cucumber-masterclass",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "cypress open"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ahmad-billz/cypress-cucumber-masterclass.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ahmad-billz/cypress-cucumber-masterclass/issues"
+  },
+  "homepage": "https://github.com/Ahmad-billz/cypress-cucumber-masterclass#readme",
+  "dependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "cypress": "^15.11.0"
+  },
+  "devDependencies": {
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8"
+  }
+}
